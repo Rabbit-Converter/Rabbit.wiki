@@ -13,7 +13,7 @@ Rabbit is the Zawgyi <=> Unicode converter. Currently it's supporting
 
 Rabbit is the **WTFPL license** and credit may not require. However, we are welcome for your credit. If you are using rabbit in your app , please update in following list.
 
-* [Android App](use_Android_App)
-* [iOS App](use_iOS_App)
-* [Web](use_Web)
-* [Other](use_other)
+* [Android App](Android-Apps)
+* [iOS App](iOS-Apps)
+* [Web](Web)
+* [Other](Other)
