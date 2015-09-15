@@ -2,7 +2,7 @@ Rabbit is the Zawgyi <=> Unicode converter. Currently it's supporting
 
 * Java
 *  Objective-C
-*  Swift
+*  Swift / Swift 2
 *  Python
 *  PHP
 *  Ruby
