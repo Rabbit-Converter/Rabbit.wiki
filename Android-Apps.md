@@ -27,7 +27,7 @@ Font Change ဖို့အတွက် Root Access လိုအပ်ပါတ�
 
 Root မရှိသောဖုန်းတွေအတွက်လဲ App အတွင်းမှာပင် Root လုပ်နိုင်သော Mobile App များ Download ရယူနိုင်ပါတယ်။
 
-Download at [Play Store](https://play.google.com/store/apps/details?id=mmsd.phyochan.lollizwaper)
+Download at [Play Store](https://play.google.com/store/apps/details?id=mmsd.phyochan.lollizwaper) - _Removed from Google Play Store_
 
 ## MM Unicode Contact Converter
 By Aung Kyaw Paing 
@@ -35,4 +35,4 @@ By Aung Kyaw Paing
 A simple Offline Zawgyi to Unicode Converter for Contact Names. 
 Just click on "Start" and Review the Changes and Save the contacts
 
-Download at [Play Store](https://play.google.com/store/apps/details?id=aungkyawpaing.unicontactconverter)
+Download at [Play Store](https://play.google.com/store/apps/details?id=aungkyawpaing.unicontactconverter) - _Removed from Google Play Store_
